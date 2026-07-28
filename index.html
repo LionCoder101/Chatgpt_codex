@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="my">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Burmese AI Engineer roadmap, learning resources, and n8n projects." />
+    <title>AI Engineer Roadmap | Myanmar</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Myanmar:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="auth.js"></script>
+  </head>
+  <body>
+    <header class="hero" id="home">
+      <nav class="nav wrap">
+        <a class="brand" href="#home"><span>✦</span> AI Path MM</a>
+        <div class="nav-links">
+          <a href="#roadmap">Roadmap</a>
+          <a href="#n8n">n8n</a>
+          <a href="#resources">Resources</a>
+          <button class="logout" type="button" id="logoutButton">ထွက်ရန်</button>
+        </div>
+      </nav>
+      <div class="hero-content wrap">
+        <p class="eyebrow">2026 LEARNING GUIDE</p>
+        <h1>AI Engineer ဖြစ်ဖို့<br /><em>သင်ယူရမယ့် လမ်းကြောင်း</em></h1>
+        <p class="lead">AI Engineer ဆိုတာ model ကိုသုံးပြီး လူတွေတကယ်အသုံးပြုနိုင်တဲ့ product, automation နဲ့ application တွေ တည်ဆောက်သူပါ။ Beginner ကနေ portfolio-ready အထိ လိုက်လုပ်လို့ရအောင် စီစဉ်ပေးထားပါတယ်။</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#roadmap">Roadmap စတင်ကြည့်ရန် <span>→</span></a>
+          <a class="button ghost" href="#n8n">n8n ကို သိချင်တယ်</a>
+        </div>
+        <div class="stats">
+          <div><strong>6</strong><span>လ အကြံပြု plan</span></div>
+          <div><strong>3</strong><span>Portfolio projects</span></div>
+          <div><strong>1</strong><span>နေ့စဉ် အဆင့်လိုက်လုပ်ခြင်း</span></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro wrap">
+        <p class="section-tag">အရင်နားလည်ရမယ့်အချက်</p>
+        <h2>AI Engineer = <span>Software Engineer</span> + <span>AI/ML</span> + <span>Product thinking</span></h2>
+        <p>Model တစ်ခု train လုပ်တတ်ရုံနဲ့မပြီးပါဘူး။ API ချိတ်ခြင်း၊ data သိမ်းခြင်း၊ user အတွက် UI တည်ဆောက်ခြင်း၊ result ကို စစ်ဆေးခြင်း၊ deploy လုပ်ခြင်းတို့ကိုလည်း သိထားရပါမယ်။ အစပိုင်းမှာ Python + LLM application ကို အဓိကထားပြီး နောက်မှ Deep Learning ကို ချဲ့ပါ။</p>
+      </section>
+
+      <section class="roadmap-section" id="roadmap">
+        <div class="wrap">
+          <div class="section-heading"><div><p class="section-tag">THE ROADMAP</p><h2>အဆင့်လိုက် သင်ယူမယ်</h2></div><p>တစ်ပတ်လျှင် 10–15 နာရီပေးနိုင်လျှင် 6 လခန့်။ အချိန်နည်းလျှင် အဆင့်တစ်ခုစီကို ပိုကြာအောင်ယူလို့ရပါတယ်။</p></div>
+          <div class="timeline">
+            <article class="step open"><button class="step-head" aria-expanded="true"><span class="num">01</span><span><small>WEEKS 1–6</small><strong>Programming & Web Fundamentals</strong></span><b>−</b></button><div class="step-body"><p><b>ရည်ရွယ်ချက်:</b> AI feature ပါတဲ့ website/app တစ်ခုကို ကိုယ်တိုင်ရေးတတ်ရန်။</p><ul><li>Python — variables, functions, OOP, files, error handling</li><li>Git/GitHub, terminal, VS Code, debugging</li><li>HTTP, JSON, REST API, FastAPI</li><li>SQL / PostgreSQL, HTML/CSS/JavaScript အခြေခံ</li></ul><div class="mini-project">လုပ်ရန်: <b>To-do API</b> တစ်ခုရေးပြီး database နှင့်ချိတ်၊ Docker ဖြင့် run ကြည့်ပါ။</div></div></article>
+            <article class="step"><button class="step-head" aria-expanded="false"><span class="num">02</span><span><small>WEEKS 7–10</small><strong>Data & Classical Machine Learning</strong></span><b>+</b></button><div class="step-body"><p><b>ရည်ရွယ်ချက်:</b> data မှ result ထုတ်ပြီး မှန်/မမှန်ကို တိုင်းတာတတ်ရန်။</p><ul><li>NumPy, pandas, data visualization</li><li>Train / validation / test split နှင့် data leakage</li><li>Regression, classification, scikit-learn</li><li>Metrics — accuracy, precision, recall, F1</li></ul><div class="mini-project">လုပ်ရန်: <b>Spam classifier</b> သို့မဟုတ် <b>house-price predictor</b> ကို API အဖြစ် deploy လုပ်ပါ။</div></div></article>
+            <article class="step"><button class="step-head" aria-expanded="false"><span class="num">03</span><span><small>WEEKS 11–14</small><strong>Deep Learning & PyTorch</strong></span><b>+</b></button><div class="step-body"><p><b>ရည်ရွယ်ချက်:</b> neural network နှင့် transformer concept ကို နားလည်ရန်။</p><ul><li>Tensors, gradients, backpropagation, optimizers</li><li>Neural networks, CNN, attention, transformers</li><li>GPU basics, batching, fine-tuning</li><li>Experiment tracking နှင့် reproducibility</li></ul><div class="mini-project">လုပ်ရန်: <b>Image or text classifier</b> တစ်ခု fine-tune လုပ်၍ inference app တည်ဆောက်ပါ။</div></div></article>
+            <article class="step"><button class="step-head" aria-expanded="false"><span class="num">04</span><span><small>WEEKS 15–20</small><strong>LLM Apps, RAG & Evaluation</strong></span><b>+</b></button><div class="step-body"><p><b>ရည်ရွယ်ချက်:</b> ChatGPT လို model ကို real product အဖြစ် လုံခြုံစွာသုံးတတ်ရန်။</p><ul><li>Prompting, structured output, tool/function calling</li><li>Embeddings, vector database, chunking, reranking</li><li>RAG — document များထဲမှ answer ရှာပေးခြင်း</li><li>Cost, latency, hallucination, prompt-injection ကာကွယ်ခြင်း</li><li>Evals — test questions ဖြင့် quality တိုင်းတာခြင်း</li></ul><div class="mini-project">လုပ်ရန်: <b>Myanmar document Q&A assistant</b> — answer နှင့် source citation ပါအောင်တည်ဆောက်ပါ။</div></div></article>
+            <article class="step"><button class="step-head" aria-expanded="false"><span class="num">05</span><span><small>WEEKS 21–24</small><strong>Agents, n8n & Production</strong></span><b>+</b></button><div class="step-body"><p><b>ရည်ရွယ်ချက်:</b> AI ကို apps များနှင့်ချိတ်၍ reliable workflow အဖြစ် အလုပ်လုပ်စေရန်။</p><ul><li>Workflow state, retries, approval, logs</li><li>n8n automation နှင့် webhooks</li><li>Authentication, secrets, rate limiting</li><li>Docker, deployment, monitoring</li></ul><div class="mini-project">လုပ်ရန်: <b>AI support-ticket workflow</b> — classify → draft reply → human approval → send လုပ်ပါ။</div></div></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="n8n-section" id="n8n"><div class="wrap"><div class="n8n-grid"><div><p class="section-tag light">WHAT IS n8n?</p><h2>n8n က AI ကို<br />အလုပ်လုပ်စေတဲ့ <em>automation tool</em> ပါ</h2><p>n8n မှာ code အများကြီးမရေးဘဲ nodes တွေကိုချိတ်ပြီး workflow ဆောက်နိုင်ပါတယ်။ ဥပမာ Google Form ရောက်လာတာ → AI က summary ရေး → Telegram/Email ပို့တာမျိုးပါ။</p><p><b>AI Engineer ဖြစ်ဖို့ n8n တစ်ခုတည်း မလုံလောက်ပါ။</b> ဒါပေမယ့် API, webhook, authentication, data flow နဲ့ production workflow concept တွေကို လက်တွေ့မြန်မြန်သင်ဖို့ အရမ်းကောင်းပါတယ်။</p><a class="button cream" href="https://docs.n8n.io/" target="_blank" rel="noreferrer">Official n8n Docs ↗</a></div><aside class="flow-card"><p>EXAMPLE WORKFLOW</p><div class="flow"><span>📩 Gmail Trigger</span><i>↓</i><span>🤖 AI: classify</span><i>↓</i><span>🧑 Human approval</span><i>↓</i><span>📊 Notion / Sheet</span></div><small>အရေးကြီးတဲ့ reply, payment, post လို action မျိုးတွေကို AI တစ်ခုတည်းဆုံးဖြတ်မစေဘဲ approval step အမြဲထည့်ပါ။</small></aside></div>
+        <div class="project-heading"><p class="section-tag light">BUILD THESE IN ORDER</p><h3>n8n Beginner Project Ideas</h3></div>
+        <div class="projects"><article><span>01</span><h4>Daily AI News Digest</h4><p>RSS/API မှ AI news ယူ → AI က Burmese summary → Telegram ပို့</p><small>သင်ရမည်: Schedule, HTTP Request, AI, Telegram</small></article><article><span>02</span><h4>Form Response Assistant</h4><p>Google Form → AI က category သတ်မှတ် → Google Sheet/Notion သိမ်း → Email draft</p><small>သင်ရမည်: Webhook, data mapping, conditions</small></article><article><span>03</span><h4>Document Q&A Bot</h4><p>PDF upload → text extract → vector store → user မေးခွန်းကို source ပါအောင်ဖြေ</p><small>သင်ရမည်: RAG, embeddings, retrieval</small></article><article><span>04</span><h4>Customer Support Triage</h4><p>Support email → urgency ခွဲ → FAQ answer draft → human approve → reply</p><small>သင်ရမည်: agent safety, approval, logging</small></article></div>
+      </div></section>
+
+      <section class="resources wrap" id="resources"><div class="section-heading"><div><p class="section-tag">TRUSTED RESOURCES</p><h2>သင်ယူဖို့ Website & YouTube</h2></div><p>Random tutorial များကို တစ်ခုပြီးတစ်ခုမခုန်ပါနဲ့။ အောက်က learning order အတိုင်း project တစ်ခုစီနဲ့ လိုက်လုပ်ပါ။</p></div><div class="resource-tabs" role="tablist"><button class="active" data-filter="all">အားလုံး</button><button data-filter="foundation">အခြေခံ</button><button data-filter="llm">LLM / AI</button><button data-filter="n8n">n8n</button></div><div class="resource-grid">
+        <a class="resource foundation" href="https://cs50.harvard.edu/python/" target="_blank" rel="noreferrer"><span class="icon">PY</span><div><small>WEBSITE</small><h4>CS50 Python</h4><p>Python ကို structured course အဖြစ် အခြေခံမှစသင်ရန်။</p></div><b>↗</b></a>
+        <a class="resource foundation" href="https://www.youtube.com/@freecodecamp" target="_blank" rel="noreferrer"><span class="icon red">▶</span><div><small>YOUTUBE</small><h4>freeCodeCamp.org</h4><p>Python, SQL, Git, web development long-form courses.</p></div><b>↗</b></a>
+        <a class="resource llm" href="https://www.deeplearning.ai/" target="_blank" rel="noreferrer"><span class="icon green">DL</span><div><small>WEBSITE</small><h4>DeepLearning.AI</h4><p>ML, deep learning, LLM application courses အတွက်ကောင်းသည်။</p></div><b>↗</b></a>
+        <a class="resource llm" href="https://www.youtube.com/@Deeplearningai" target="_blank" rel="noreferrer"><span class="icon red">▶</span><div><small>YOUTUBE</small><h4>DeepLearningAI</h4><p>Andrew Ng team ၏ AI explainers နှင့် practical videos.</p></div><b>↗</b></a>
+        <a class="resource llm" href="https://academy.openai.com/" target="_blank" rel="noreferrer"><span class="icon dark">OA</span><div><small>WEBSITE</small><h4>OpenAI Academy</h4><p>AI fundamentals, applied workflows, agents ကို free self-paced သင်နိုင်သည်။</p></div><b>↗</b></a>
+        <a class="resource llm" href="https://docs.pytorch.org/docs/stable/index.html" target="_blank" rel="noreferrer"><span class="icon orange">🔥</span><div><small>DOCUMENTATION</small><h4>PyTorch Docs</h4><p>Deep learning ကို code ဖြင့်လေ့ကျင့်ရန် official guide.</p></div><b>↗</b></a>
+        <a class="resource n8n" href="https://docs.n8n.io/courses/level-one/" target="_blank" rel="noreferrer"><span class="icon violet">n8n</span><div><small>FREE COURSE</small><h4>n8n Level 1</h4><p>Nodes, workflows, expressions အခြေခံကို official course ဖြင့်စပါ။</p></div><b>↗</b></a>
+        <a class="resource n8n" href="https://www.youtube.com/@n8n-io" target="_blank" rel="noreferrer"><span class="icon red">▶</span><div><small>YOUTUBE</small><h4>n8n Official</h4><p>Automation, AI workflow နှင့် feature tutorials.</p></div><b>↗</b></a>
+      </div></section>
+
+      <section class="plan"><div class="wrap"><p class="section-tag">YOUR FIRST 7 DAYS</p><h2>ဒီနေ့က စလိုက်ပါ</h2><ol><li><b>Day 1:</b> Python install, VS Code install, GitHub account ဖွင့်</li><li><b>Day 2–3:</b> Python basics — variables, loops, functions</li><li><b>Day 4:</b> API ဆိုတာဘာလဲ လေ့လာပြီး public API တစ်ခုခေါ်ကြည့်</li><li><b>Day 5:</b> n8n Cloud/local setup နှင့် Schedule → Telegram workflow လုပ်</li><li><b>Day 6:</b> OpenAI/LLM API ဖြင့် text summarize လုပ်ကြည့်</li><li><b>Day 7:</b> GitHub repo တစ်ခုတွင် project နဲ့ လေ့လာခဲ့တာ README ရေးတင်</li></ol></div></section>
+    </main>
+    <footer><div class="wrap"><span>✦ AI Path MM</span><p>တစ်နေ့တစ်နည်း နည်းနည်းချင်း build လုပ်ပါ။</p></div></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
